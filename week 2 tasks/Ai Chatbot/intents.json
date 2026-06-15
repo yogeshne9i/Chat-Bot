@@ -1,0 +1,54 @@
+{
+  "greeting": {
+    "patterns": ["hi", "hello", "hey"],
+    "response": "Hello! How can I help you?"
+  },
+  "bye": {
+    "patterns": ["bye", "goodbye"],
+    "response": "Goodbye! Have a great day."
+  },
+  "thanks": {
+    "patterns": ["thanks", "thank you"],
+    "response": "You're welcome!"
+  },
+  "name": {
+    "patterns": ["what is your name", "who are you"],
+    "response": "I am an AI Chatbot."
+  },
+  "help": {
+    "patterns": ["help", "support"],
+    "response": "I can answer basic questions."
+  },
+  "course": {
+    "patterns": ["which course", "course details"],
+    "response": "This chatbot was created for the AI internship project."
+  },
+  "time": {
+    "patterns": ["time", "current time"],
+    "response": "Please check your system clock."
+  },
+  "weather": {
+    "patterns": ["weather", "temperature"],
+    "response": "I cannot access live weather data."
+  },
+  "project": {
+    "patterns": ["project", "assignment"],
+    "response": "This is an AI chatbot assignment."
+  },
+  "creator": {
+    "patterns": ["who made you", "creator"],
+    "response": "I was developed by Yogesh Negi."
+  },
+  "age": {
+  "patterns": ["how old are you", "your age"],
+  "response": "I am an AI program and do not have an age."
+},
+"location": {
+  "patterns": ["where are you", "your location"],
+  "response": "I exist in the digital world."
+},
+"joke": {
+  "patterns": ["tell me a joke", "joke"],
+  "response": "Why do programmers prefer dark mode? Because light attracts bugs!"
+}
+}
